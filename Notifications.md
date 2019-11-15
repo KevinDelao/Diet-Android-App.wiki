@@ -1,0 +1,1 @@
+The user will be given a choice to turn on reminder notifications to remind them when to eat. If the user is on track to surpass their calorie limit, a reminder to tell the user that information can also be turned on.
