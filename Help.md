@@ -1,0 +1,1 @@
+A help page that tells the user what each page is for and what each item in the page does.
