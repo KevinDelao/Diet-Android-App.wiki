@@ -1,0 +1,1 @@
+A page that the user can add foods and their prices to, so that the user can track their budget.
