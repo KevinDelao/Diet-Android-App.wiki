@@ -1,1 +1,1 @@
-This page will offer the user a list of diets they can follow if they do not want to create their own diets.
+This page will offer the user a list of diets they can follow if they do not want to create their own diets. They may also choose to create their own diet plans that suit them.
