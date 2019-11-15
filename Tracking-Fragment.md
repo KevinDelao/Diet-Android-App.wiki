@@ -1,0 +1,1 @@
+This fragment will be where the user inputs what they have eaten or drunk. It will also have a search function for common foods and their calories. The calories of chosen foods will be set for the user, but they can change the calorie count of a certain item if they choose to.
