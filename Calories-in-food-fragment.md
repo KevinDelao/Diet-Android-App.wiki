@@ -1,1 +1,1 @@
-This fragment will contain the amount of calories in foods that are common in diets that are used to loose weight.
+This fragment will contain foods and their calorie count in diets that are commonly used to loose weight.
