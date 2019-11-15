@@ -1,0 +1,1 @@
+This fragment will allow the user to record their calories and weight.
