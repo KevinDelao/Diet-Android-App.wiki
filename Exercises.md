@@ -1,0 +1,1 @@
+This fragment contains exercises the user can click on to choose. Once an exercise is clicked on, it will show the user what exercises to do and for how long.
